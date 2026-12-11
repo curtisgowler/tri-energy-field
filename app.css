@@ -1,0 +1,26 @@
+:root{--bg:#232456;--btn:#3D73B0;--wait:#e0a100;--ok:#2e8b57}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--bg);color:#fff;font:16px/1.5 -apple-system,system-ui,Segoe UI,Roboto,sans-serif}
+body{display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
+.bar{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid #ffffff22;min-height:52px}
+.bar b{flex:1;font-size:17px}
+.back{background:none;border:0;color:#cfe0ff;font:inherit;min-height:44px;cursor:pointer;padding:0 4px}
+.back:not([hidden])+b{display:none}
+.pill{font-size:12px;padding:3px 10px;border-radius:99px;background:#ffffff22;white-space:nowrap}
+.pill.on{background:var(--ok)}.pill.off{background:var(--wait);color:#231a00}
+.notice{margin:10px 12px 0;padding:10px 12px;border-radius:12px;background:#ffffff14;font-size:14px}
+.notice.warn{background:#e0a10030;color:#ffe7a8}.notice.good{background:#2e8b5740;color:#d3f7e0}
+.notice button{margin-left:8px}
+main{flex:1;overflow:auto;padding:12px 12px calc(16px + env(safe-area-inset-bottom))}
+#tool{flex:1;width:100%;border:0;background:#fff}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{position:relative;background:#ffffff14;border:1px solid #ffffff26;border-radius:14px;padding:14px 12px;min-height:84px;color:#fff;font:600 15px inherit;text-align:left;cursor:pointer}
+.tile small{display:block;font-weight:400;font-size:12px;color:#c9cde8;margin-top:4px}
+.tile.dim{opacity:.5}
+.badge{position:absolute;top:8px;right:8px;background:var(--wait);color:#231a00;border-radius:99px;font-size:12px;padding:1px 8px;font-weight:800}
+.btn{background:var(--btn);color:#fff;border:0;border-radius:10px;font:700 15px inherit;min-height:44px;padding:0 14px;cursor:pointer}
+.row{display:flex;justify-content:space-between;gap:10px;background:#ffffff12;border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:14px}
+.row span:last-child{white-space:nowrap;font-size:12px;color:#d7dbf3}
+.small{font-size:13px;color:#c9cde8}
+.card{background:#ffffff12;border-radius:14px;padding:16px;max-width:520px}
+button:focus-visible{outline:3px solid #9cc3ff;outline-offset:2px}
